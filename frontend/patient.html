@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Patient Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="edit-page">
+
+  <div class="card edit-card">
+    <h2>Patient Details</h2>
+
+    <input id="name" placeholder="Patient Name">
+    <input id="age" type="number" placeholder="Age">
+    <input id="condition" placeholder="Condition">
+
+    <div class="btn-group">
+      <button onclick="savePatient()">Save / Update</button>
+      <button class="danger" onclick="deletePatient()">Delete</button>
+    </div>
+
+    <a href="index.html">← Back to Dashboard</a>
+  </div>
+
+  <script>
+    /* ===== LOAD EXISTING DATA ===== */
+    document.getElementById("name").value =
+      localStorage.getItem("pName") || "";
+
+    document.getElementById("age").value =
+      localStorage.getItem("pAge") || "";
+
+    document.getElementById("condition").value =
+      localStorage.getItem("pCondition") || "";
+
+    /* ===== WRITE / UPDATE ===== */
+    function savePatient() {
+      const name = document.getElementById("name").value.trim();
+      const age = document.getElementById("age").value.trim();
+      const condition = document.getElementById("condition").value.trim();
+
+      if (!name || !age) {
+        alert("Name and Age are required");
+        return;
+      }
+
+      localStorage.setItem("pName", name);
+      localStorage.setItem("pAge", age);
+      localStorage.setItem("pCondition", condition);
+
+      alert("Patient saved successfully");
+    }
+
+    /* ===== DELETE ===== */
+    function deletePatient() {
+      if (!confirm("Delete patient details permanently?")) return;
+
+      localStorage.removeItem("pName");
+      localStorage.removeItem("pAge");
+      localStorage.removeItem("pCondition");
+
+      alert("Patient deleted");
+
+      document.getElementById("name").value = "";
+      document.getElementById("age").value = "";
+      document.getElementById("condition").value = "";
+    }
+  </script>
+
+</body>
+
+</html>

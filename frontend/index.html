@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>RESPIRASENSE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="parent">
+
+    <!-- MENU (div1) -->
+    <div class="div1">
+      <span class="menu">☰</span>
+    </div>
+
+    <!-- HEADER (div2) -->
+    <div class="div2">
+      <h2>RespiraSense</h2>
+    </div>
+
+    <!-- DOCTOR (div6) -->
+    <div class="div6">
+      <div class="doctor">
+        <span>Dr. Lee</span>
+        <div class="avatar">👤</div>
+      </div>
+    </div>
+
+    <!-- HEARTBEAT (div4) -->
+    <div class="div4 card">
+      <h3>Heartbeat <span>(BPM)</span></h3>
+      <div class="big-value" id="hrValue">--</div>
+      <canvas id="hrChart"></canvas>
+      <small>Normal Range: 60 – 100</small>
+    </div>
+
+    <!-- RESPIRATION (div5) -->
+    <div class="div5 card">
+      <h3>Respiration Rate <span>(Breaths/min)</span></h3>
+      <div class="big-value" id="rrValue">--</div>
+      <canvas id="rrChart"></canvas>
+      <small>Normal Range: 12 – 20</small>
+    </div>
+
+    <!-- PATIENT DETAILS (div7) -->
+    <div class="div7 card patient">
+      <h3>Patient Details</h3>
+      <div class="patient-info">
+        <div class="photo">👤</div>
+        <div>
+          <p class="name" id="pName">--</p>
+          <p class="condition" id="pCondition">--</p>
+        </div>
+      </div>
+      <a href="patient.html" class="edit">Edit Patient →</a>
+    </div>
+
+    <!-- TEMPERATURE (div8) -->
+    <div class="div8 card temperature">
+      <h3>Temperature</h3>
+      <div class="temp-value" id="tempValue">98.2 °F</div>
+      <small>Normal Range: 96.8 – 99.5 °F</small>
+      <br>
+      <a href="temperature.html">Update →</a>
+    </div>
+
+    <!-- PRESCRIPTION (div9-1) -->
+    <div class="div9-1 card">
+      <span style="font-size: 24px;">💊</span>
+      <h3 style="margin: 0;">Prescription</h3>
+    </div>
+
+    <!-- DOCTOR NOTES (div9-2) -->
+    <div class="div9-2 card">
+      <span style="font-size: 24px;">📋</span>
+      <h3 style="margin: 0;">Doctor Notes</h3>
+    </div>
+
+    <!-- EMERGENCY (div9-3) -->
+    <div class="div9-3 card">
+      <span style="font-size: 24px;">🚨</span>
+      <h3 style="margin: 0;">Emergency</h3>
+    </div>
+
+    <!-- DOCUMENTS (div9-4) -->
+    <div class="div9-4 card">
+      <span style="font-size: 24px;">📁</span>
+      <h3 style="margin: 0;">Documents</h3>
+    </div>
+
+    <!-- ALERTS (div10) -->
+    <div class="div10 card">
+      <h3>Alerts / Notes</h3>
+      <p>No alerts</p>
+    </div>
+
+    <!-- EXPORT CSV (div11) -->
+    <!-- EXPORT BUTTONS (div11) -->
+    <div class="div11 card"
+      style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px;">
+      <button id="exportCsv" style="width: 100%;">Export to CSV</button>
+      <button id="exportExcel" style="width: 100%;">Export to Excel</button>
+    </div>
+
+    <!-- ABOUT (div12) -->
+    <div class="div12 card"
+      style="display: flex; align-items: center; justify-content: flex-start; padding-left: 20px; gap: 10px;">
+      <span style="font-size: 24px; color: #334155;">ⓘ</span>
+      <span style="font-weight: bold; color: #334155;">About RespiraSense</span>
+    </div>
+
+    <!-- SCROLLING TEXT (div13) -->
+    <div class="div13 card" style="padding: 0; align-items: center; display: flex;">
+      <div class="scrolling-container">
+        <div class="scrolling-text">THIS IS A FINAL YEAR PROJECT IDEA DEVELOPED BY OUR TEAM "RESPIRASENSE"</div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

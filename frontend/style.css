@@ -1,0 +1,367 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  color: #0f172a;
+  /* Slate 900 */
+  background-color: #f8fafc;
+  /* Slate 50 */
+  background-image:
+    radial-gradient(1200px 600px at 20% 10%, rgba(56, 189, 248, 0.1), transparent 40%),
+    radial-gradient(1000px 500px at 80% 30%, rgba(34, 197, 94, 0.1), transparent 45%);
+}
+
+/* GRID */
+/* GRID */
+.parent {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(7, 1fr) 0.6fr;
+  gap: 9px;
+  padding: 14px;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+/* GRID AREAS */
+.div1 {
+  grid-column: span 1;
+  grid-row-start: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.div2 {
+  grid-column: span 6 / span 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Center content */
+  padding-left: 0;
+  /* Remove padding */
+}
+
+.div2 h2 {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 3.5rem;
+  /* Increased size */
+  color: #000000;
+  /* Green color suitable for dark/light backgrounds (tailwindcss green-500 equivalent) */
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.div4 {
+  grid-column: span 3 / span 3;
+  grid-row: span 3 / span 3;
+  grid-column-start: 1;
+  grid-row-start: 2;
+}
+
+.div5 {
+  grid-column: span 3 / span 3;
+  grid-row: span 3 / span 3;
+  grid-column-start: 4;
+  grid-row-start: 2;
+}
+
+.div6 {
+  grid-column-start: 8;
+  grid-row-start: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.div7 {
+  grid-column: span 2 / span 2;
+  grid-row: span 2 / span 2;
+  grid-column-start: 7;
+  grid-row-start: 2;
+}
+
+.div8 {
+  grid-column: span 2 / span 2;
+  grid-row: span 3 / span 3;
+  grid-column-start: 1;
+  grid-row-start: 5;
+}
+
+/* Sub-sections replacing div9 */
+.div9-1,
+.div9-2,
+.div9-3,
+.div9-4 {
+  background: linear-gradient(135deg, #2563eb, #06b6d4) !important;
+  /* Blue gradient */
+  color: white !important;
+  display: flex !important;
+  justify-content: flex-start !important;
+  /* Align left */
+  align-items: center !important;
+  padding-left: 20px !important;
+  gap: 15px;
+  /* Space between icon and text */
+}
+
+.div9-1 h3,
+.div9-2 h3,
+.div9-3 h3,
+.div9-4 h3 {
+  color: white !important;
+}
+
+.div9-1 {
+  grid-column: span 2 / span 2;
+  grid-row: span 1 / span 1;
+  grid-column-start: 7;
+  grid-row-start: 4;
+}
+
+.div9-2 {
+  grid-column: span 2 / span 2;
+  grid-row: span 1 / span 1;
+  grid-column-start: 7;
+  grid-row-start: 5;
+}
+
+.div9-3 {
+  grid-column: span 2 / span 2;
+  grid-row: span 1 / span 1;
+  grid-column-start: 7;
+  grid-row-start: 6;
+}
+
+.div9-4 {
+  grid-column: span 2 / span 2;
+  grid-row: span 1 / span 1;
+  grid-column-start: 7;
+  grid-row-start: 7;
+}
+
+.div10 {
+  grid-column: span 4 / span 4;
+  grid-row: span 2 / span 2;
+  grid-column-start: 3;
+  grid-row-start: 5;
+}
+
+.div11 {
+  grid-column: span 2 / span 2;
+  grid-column-start: 3;
+  grid-row-start: 7;
+}
+
+.div12 {
+  grid-column: span 2 / span 2;
+  grid-column-start: 5;
+  grid-row-start: 7;
+}
+
+.div13 {
+  grid-column: span 8 / span 8;
+  grid-row-start: 8;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Override for Header (div1) to remove box layout */
+/* Override for Header (div1) and Footer (div13) to remove box layout */
+.div1.card,
+.div1,
+.div13.card,
+.div13 {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 14px 0;
+  display: block;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu {
+  font-size: 22px;
+  color: #334155;
+  cursor: pointer;
+}
+
+/* DOCTOR */
+.doctor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  background: #e2e8f0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+/* TEXT */
+h2 {
+  margin: 0;
+  color: #1e293b;
+}
+
+h3 {
+  margin-top: 0;
+  color: #1e293b;
+}
+
+h3 span {
+  font-weight: normal;
+  font-size: 13px;
+  color: #64748b;
+  /* Slate 500 */
+}
+
+.big-value {
+  font-size: 46px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+.temp-value {
+  font-size: 42px;
+  font-weight: bold;
+  color: #eab308;
+  /* Darker yellow for visibility on white */
+}
+
+.patient-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.photo {
+  width: 48px;
+  height: 48px;
+  background: #e2e8f0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.name {
+  font-weight: bold;
+  margin: 0;
+}
+
+.condition {
+  margin: 0;
+  font-size: 0.9em;
+  color: #64748b;
+}
+
+.edit {
+  margin-top: 12px;
+  display: inline-block;
+  color: #0ea5e9;
+  /* Sky 500 */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+canvas {
+  width: 100% !important;
+  height: 130px !important;
+  /* Reduced to fit in grid */
+  max-height: 100%;
+}
+
+/* EDIT PAGE SPECIFIC */
+.edit-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f8fafc;
+}
+
+.edit-card {
+  width: 300px;
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 15px;
+  width: 80%;
+}
+
+button {
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #0284c7;
+}
+
+/* SCROLLING TEXT */
+.scrolling-container {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.scrolling-text {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll-left 10s linear infinite;
+  font-weight: bold;
+  font-size: 18px;
+  color: #334155;
+  text-transform: uppercase;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}

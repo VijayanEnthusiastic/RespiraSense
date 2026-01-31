@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Temperature</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="edit-page">
+
+<div class="card edit-card">
+  <h2>Update Temperature</h2>
+  <input id="tempInput" type="number" step="0.1" placeholder="Enter °F">
+  <button onclick="saveTemp()">Save</button>
+  <a href="index.html">← Back</a>
+</div>
+
+<script>
+function saveTemp() {
+  const v = document.getElementById("tempInput").value;
+  if (!v) return;
+  localStorage.setItem("temperature", v);
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
